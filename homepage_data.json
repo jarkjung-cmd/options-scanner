@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01T03:05:56.444604+00:00",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T11:15:54.787736+00:00",
   "items": [
     {
-      "ticker": "CRWD",
+      "ticker": "BE",
       "direction": "call",
       "strike": 250.0,
-      "strike_volume": 11184,
+      "strike_volume": 15360,
       "expiry": "2026-12-04",
-      "total_volume": 77273,
-      "vol_oi_ratio": 1.38,
-      "volume_ratio_vs_avg": 1.4
+      "total_volume": 187159,
+      "vol_oi_ratio": 4798.95,
+      "volume_ratio_vs_avg": 2.32
     },
     {
-      "ticker": "APP",
+      "ticker": "CLSK",
       "direction": "call",
-      "strike": 440.0,
-      "strike_volume": 5842,
+      "strike": 6.5,
+      "strike_volume": 36918,
       "expiry": "2026-12-04",
-      "total_volume": 29029,
-      "vol_oi_ratio": 1.29,
-      "volume_ratio_vs_avg": 1.38
+      "total_volume": 51573,
+      "vol_oi_ratio": null,
+      "volume_ratio_vs_avg": 3.23
     },
     {
-      "ticker": "DHR",
+      "ticker": "DDOG",
       "direction": "call",
-      "strike": 240.0,
-      "strike_volume": 4038,
+      "strike": 190.0,
+      "strike_volume": 2004,
       "expiry": "2026-12-04",
-      "total_volume": 4921,
-      "vol_oi_ratio": 3.7,
-      "volume_ratio_vs_avg": 0.47
+      "total_volume": 17354,
+      "vol_oi_ratio": null,
+      "volume_ratio_vs_avg": 2.6
     }
   ]
 }
