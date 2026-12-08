@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04T21:09:56.517570+00:00",
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T02:32:03.758274+00:00",
   "items": [
+    {
+      "ticker": "AAPL",
+      "direction": "call",
+      "strike": 355.0,
+      "strike_volume": 10272,
+      "expiry": "2026-12-09",
+      "total_volume": 223645,
+      "vol_oi_ratio": 0.97,
+      "volume_ratio_vs_avg": 0.39
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "call",
+      "strike": 275.0,
+      "strike_volume": 6829,
+      "expiry": "2026-12-11",
+      "total_volume": 118938,
+      "vol_oi_ratio": 0.78,
+      "volume_ratio_vs_avg": 0.33
+    },
     {
       "ticker": "AMD",
       "direction": "call",
-      "strike": 460.0,
-      "strike_volume": 38335,
-      "expiry": "2026-12-04",
-      "total_volume": 552422,
-      "vol_oi_ratio": 2.26,
-      "volume_ratio_vs_avg": 1.27
-    },
-    {
-      "ticker": "COIN",
-      "direction": "call",
-      "strike": 100.0,
-      "strike_volume": 7419,
+      "strike": 450.0,
+      "strike_volume": 3721,
       "expiry": "2026-12-11",
-      "total_volume": 156221,
-      "vol_oi_ratio": 0.9,
-      "volume_ratio_vs_avg": 2.68
-    },
-    {
-      "ticker": "DAL",
-      "direction": "call",
-      "strike": 85.0,
-      "strike_volume": 5954,
-      "expiry": "2026-12-11",
-      "total_volume": 29089,
-      "vol_oi_ratio": 0.77,
-      "volume_ratio_vs_avg": 4.36
+      "total_volume": 101464,
+      "vol_oi_ratio": 0.65,
+      "volume_ratio_vs_avg": 0.23
     }
   ]
 }
