@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-10",
-  "updated_at": "2026-12-10T03:34:02.590918+00:00",
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T06:07:44.555174+00:00",
   "items": [
     {
-      "ticker": "ADBE",
-      "direction": "put",
-      "strike": 200.0,
-      "strike_volume": 7015,
+      "ticker": "AMC",
+      "direction": "call",
+      "strike": 4.0,
+      "strike_volume": 38785,
       "expiry": "2026-12-11",
-      "total_volume": 98679,
-      "vol_oi_ratio": 0.53,
-      "volume_ratio_vs_avg": 7.42
+      "total_volume": 119024,
+      "vol_oi_ratio": 0.52,
+      "volume_ratio_vs_avg": 3.7
     },
     {
       "ticker": "CSX",
       "direction": "call",
       "strike": 51.0,
-      "strike_volume": 20255,
-      "expiry": "2026-12-11",
-      "total_volume": 80987,
-      "vol_oi_ratio": 1.46,
-      "volume_ratio_vs_avg": 20.92
+      "strike_volume": 21192,
+      "expiry": "2026-12-18",
+      "total_volume": 68264,
+      "vol_oi_ratio": 1.01,
+      "volume_ratio_vs_avg": 5.38
     },
     {
       "ticker": "CI",
@@ -28,9 +28,9 @@
       "strike": 200.0,
       "strike_volume": 25200,
       "expiry": "2026-12-18",
-      "total_volume": 27776,
-      "vol_oi_ratio": 1.46,
-      "volume_ratio_vs_avg": 6.23
+      "total_volume": 30071,
+      "vol_oi_ratio": 1.58,
+      "volume_ratio_vs_avg": 4.17
     }
   ]
 }
