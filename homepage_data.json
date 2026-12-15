@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12T06:07:35.423014+00:00",
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T10:18:00.264644+00:00",
   "items": [
     {
-      "ticker": "AAPL",
+      "ticker": "BBY",
       "direction": "call",
-      "strike": 345.0,
-      "strike_volume": 13207,
-      "expiry": "2026-12-14",
-      "total_volume": 149499,
-      "vol_oi_ratio": 6.06,
-      "volume_ratio_vs_avg": 0.32
+      "strike": 75.0,
+      "strike_volume": 5907,
+      "expiry": "2026-12-18",
+      "total_volume": 28789,
+      "vol_oi_ratio": 1.04,
+      "volume_ratio_vs_avg": 6.62
     },
     {
-      "ticker": "CVX",
+      "ticker": "CI",
       "direction": "call",
-      "strike": 225.0,
-      "strike_volume": 20591,
+      "strike": 200.0,
+      "strike_volume": 25200,
       "expiry": "2026-12-18",
-      "total_volume": 72152,
-      "vol_oi_ratio": 0.55,
-      "volume_ratio_vs_avg": 4.9
+      "total_volume": 27655,
+      "vol_oi_ratio": 2.04,
+      "volume_ratio_vs_avg": 2.26
     },
     {
-      "ticker": "CSX",
+      "ticker": "ALLE",
       "direction": "call",
-      "strike": 50.0,
-      "strike_volume": 32693,
+      "strike": 160.0,
+      "strike_volume": 3540,
       "expiry": "2026-12-18",
-      "total_volume": 68702,
-      "vol_oi_ratio": 0.61,
-      "volume_ratio_vs_avg": 3.76
+      "total_volume": 9098,
+      "vol_oi_ratio": 1.83,
+      "volume_ratio_vs_avg": 4.39
     }
   ]
 }
