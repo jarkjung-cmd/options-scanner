@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18T17:52:42.348001+00:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T21:17:28.904323+00:00",
   "items": [
     {
       "ticker": "AAPL",
       "direction": "call",
-      "strike": 335.0,
-      "strike_volume": 89860,
-      "expiry": "2026-12-18",
-      "total_volume": 780317,
-      "vol_oi_ratio": 0.69,
-      "volume_ratio_vs_avg": 1.99
+      "strike": 342.5,
+      "strike_volume": 236155,
+      "expiry": "2026-12-21",
+      "total_volume": 845312,
+      "vol_oi_ratio": 14.25,
+      "volume_ratio_vs_avg": 2.0
     },
     {
-      "ticker": "AI",
+      "ticker": "AMD",
       "direction": "call",
-      "strike": 5.5,
-      "strike_volume": 24076,
-      "expiry": "2026-12-18",
-      "total_volume": 75333,
-      "vol_oi_ratio": 0.93,
-      "volume_ratio_vs_avg": 3.55
+      "strike": 500.0,
+      "strike_volume": 39141,
+      "expiry": "2026-12-21",
+      "total_volume": 329754,
+      "vol_oi_ratio": 5.47,
+      "volume_ratio_vs_avg": 1.41
     },
     {
-      "ticker": "CI",
+      "ticker": "AMZN",
       "direction": "call",
-      "strike": 200.0,
-      "strike_volume": 25200,
-      "expiry": "2026-12-18",
-      "total_volume": 28290,
-      "vol_oi_ratio": 2.2,
-      "volume_ratio_vs_avg": 1.52
+      "strike": 270.0,
+      "strike_volume": 80923,
+      "expiry": "2026-12-21",
+      "total_volume": 258748,
+      "vol_oi_ratio": 8.48,
+      "volume_ratio_vs_avg": 1.17
     }
   ]
 }
