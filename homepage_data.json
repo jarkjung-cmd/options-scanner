@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-22T19:37:01.272608+00:00",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T19:17:51.583213+00:00",
   "items": [
+    {
+      "ticker": "AMD",
+      "direction": "call",
+      "strike": 480.0,
+      "strike_volume": 31373,
+      "expiry": "2026-12-23",
+      "total_volume": 244294,
+      "vol_oi_ratio": 1.39,
+      "volume_ratio_vs_avg": 1.03
+    },
     {
       "ticker": "AMZN",
       "direction": "call",
       "strike": 272.5,
-      "strike_volume": 40896,
+      "strike_volume": 44043,
       "expiry": "2026-12-23",
-      "total_volume": 214103,
-      "vol_oi_ratio": 2.16,
-      "volume_ratio_vs_avg": 0.95
+      "total_volume": 203844,
+      "vol_oi_ratio": 1.62,
+      "volume_ratio_vs_avg": 1.01
     },
     {
-      "ticker": "COHR",
+      "ticker": "AVGO",
       "direction": "call",
-      "strike": 290.0,
-      "strike_volume": 820,
-      "expiry": "2026-12-24",
-      "total_volume": 17083,
-      "vol_oi_ratio": 0.82,
-      "volume_ratio_vs_avg": 1.58
-    },
-    {
-      "ticker": "BKNG",
-      "direction": "put",
-      "strike": 141.0,
-      "strike_volume": 10865,
-      "expiry": "2026-12-24",
-      "total_volume": 12559,
-      "vol_oi_ratio": 1.93,
-      "volume_ratio_vs_avg": 1.39
+      "strike": 397.5,
+      "strike_volume": 16994,
+      "expiry": "2026-12-23",
+      "total_volume": 138457,
+      "vol_oi_ratio": 1.56,
+      "volume_ratio_vs_avg": 0.98
     }
   ]
 }
