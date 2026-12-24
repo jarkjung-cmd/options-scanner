@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23T19:17:51.583213+00:00",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T19:13:04.191143+00:00",
   "items": [
-    {
-      "ticker": "AMD",
-      "direction": "call",
-      "strike": 480.0,
-      "strike_volume": 31373,
-      "expiry": "2026-12-23",
-      "total_volume": 244294,
-      "vol_oi_ratio": 1.39,
-      "volume_ratio_vs_avg": 1.03
-    },
     {
       "ticker": "AMZN",
       "direction": "call",
-      "strike": 272.5,
-      "strike_volume": 44043,
-      "expiry": "2026-12-23",
-      "total_volume": 203844,
-      "vol_oi_ratio": 1.62,
-      "volume_ratio_vs_avg": 1.01
+      "strike": 275.0,
+      "strike_volume": 62758,
+      "expiry": "2026-12-24",
+      "total_volume": 199713,
+      "vol_oi_ratio": 1.81,
+      "volume_ratio_vs_avg": 0.94
     },
     {
-      "ticker": "AVGO",
+      "ticker": "DELL",
       "direction": "call",
-      "strike": 397.5,
-      "strike_volume": 16994,
-      "expiry": "2026-12-23",
-      "total_volume": 138457,
-      "vol_oi_ratio": 1.56,
-      "volume_ratio_vs_avg": 0.98
+      "strike": 370.0,
+      "strike_volume": 3445,
+      "expiry": "2026-12-24",
+      "total_volume": 34066,
+      "vol_oi_ratio": 0.61,
+      "volume_ratio_vs_avg": 1.76
+    },
+    {
+      "ticker": "CVNA",
+      "direction": "call",
+      "strike": 82.0,
+      "strike_volume": 5871,
+      "expiry": "2026-12-31",
+      "total_volume": 28756,
+      "vol_oi_ratio": 1.46,
+      "volume_ratio_vs_avg": 1.5
     }
   ]
 }
