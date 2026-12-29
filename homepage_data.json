@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T22:57:13.389091+00:00",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T20:25:38.729938+00:00",
   "items": [
     {
       "ticker": "AAPL",
       "direction": "call",
       "strike": 345.0,
-      "strike_volume": 127482,
-      "expiry": "2026-12-28",
-      "total_volume": 415324,
-      "vol_oi_ratio": 9.24,
-      "volume_ratio_vs_avg": 1.01
+      "strike_volume": 39738,
+      "expiry": "2026-12-30",
+      "total_volume": 267682,
+      "vol_oi_ratio": 1.11,
+      "volume_ratio_vs_avg": 0.66
     },
     {
-      "ticker": "AMD",
+      "ticker": "CRML",
       "direction": "call",
-      "strike": 480.0,
-      "strike_volume": 40693,
-      "expiry": "2026-12-28",
-      "total_volume": 301284,
-      "vol_oi_ratio": 9.17,
-      "volume_ratio_vs_avg": 1.42
+      "strike": 4.5,
+      "strike_volume": 7017,
+      "expiry": "2026-12-31",
+      "total_volume": 41204,
+      "vol_oi_ratio": 2.41,
+      "volume_ratio_vs_avg": 5.93
     },
     {
-      "ticker": "AMZN",
+      "ticker": "CRWD",
       "direction": "call",
-      "strike": 275.0,
-      "strike_volume": 89064,
-      "expiry": "2026-12-28",
-      "total_volume": 227449,
-      "vol_oi_ratio": 6.23,
-      "volume_ratio_vs_avg": 1.21
+      "strike": 270.0,
+      "strike_volume": 4811,
+      "expiry": "2026-12-31",
+      "total_volume": 31635,
+      "vol_oi_ratio": 0.62,
+      "volume_ratio_vs_avg": 0.96
     }
   ]
 }
